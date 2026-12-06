@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Práctica 17. Interruptor horario. Simulación</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <header>
+        <h1>Instalaciones eléctricas interiores</h1>
+        <p>Práctica 17. Interruptor horario. Simulación</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Práctica 17 (Interruptor horario)</a></li>
+            <li><a href="rubrica_17.html">Rúbrica evaluación</a></li>
+            <li><a href="esquema_17.html">Esquema y montaje</a></li>
+            <li class="active"><a href="simulacion_17.html">Simulación</a></li>
+            <li><a href="presupuesto.html">Presupuesto</a></li>
+            <li><a href="glosario.html">Glosario</a></li>
+            <li><a href="prl.html">Seguridad y PRL</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+
+        <h2>17.- Interruptor horario: simulación</h2>
+
+        <div class="section">
+            <h3 class="section-header">1. Programa el día</h3>
+            <p>Haz clic en los <strong>segmentos</strong> (cada uno equivale a 15 min) para programar las franjas de encendido. Ajusta la hora o pulsa <strong>«Avanzar»</strong> para que el reloj corra (1 hora por segundo). Prueba también el selector <strong>ON</strong>. No sustituye a la prueba en el taller.</p>
+            <div class="simboard">
+                <div id="disco" style="display:grid;grid-template-columns:repeat(24,1fr);gap:2px;max-width:640px;margin:0 auto 6px"></div>
+                <div style="display:grid;grid-template-columns:repeat(24,1fr);max-width:640px;margin:0 auto;font-size:9px;color:#d1e5ef" id="horas"></div>
+                <svg viewBox="0 0 440 150" role="img" aria-label="Estado del interruptor horario, la lámpara y la toma" style="max-width:520px">
+                    <path d="M20 120 H425" stroke="#fbbf24" stroke-width="4" stroke-linecap="round"/>
+                    <text x="6" y="124" fill="#fbbf24" font-size="11" font-weight="bold">L</text>
+                    <path d="M20 138 H425" stroke="#7dd3fc" stroke-width="4" stroke-linecap="round"/>
+                    <text x="6" y="142" fill="#7dd3fc" font-size="11" font-weight="bold">N</text>
+                    <rect x="40" y="15" width="120" height="85" rx="6" fill="#334e68" stroke="#c4b5fd" stroke-width="2"/>
+                    <text id="reloj" x="100" y="45" text-anchor="middle" fill="#fde047" font-size="20" font-weight="700">00:00</text>
+                    <path id="cto" d="M70 85 L100 72" stroke="#fbbf24" stroke-width="3" stroke-linecap="round"/>
+                    <circle cx="70" cy="85" r="3" fill="#fbbf24"/><circle cx="100" cy="85" r="3" fill="#e2e8f0"/>
+                    <text x="62" y="98" fill="#e2e8f0" font-size="9">1</text><text x="104" y="98" fill="#e2e8f0" font-size="9">2</text>
+                    <path d="M70 85 V120" stroke="#fbbf24" stroke-width="3"/>
+                    <path id="w2" d="M100 85 V105 H330 V60 H280 M330 60 H380" stroke="#c4b5fd" stroke-width="3" fill="none"/>
+                    <circle id="lamp" cx="265" cy="60" r="15" fill="#334e68" stroke="#e2e8f0" stroke-width="2"/>
+                    <text x="265" y="64" text-anchor="middle" fill="#0f172a" font-size="10" font-weight="700">L</text>
+                    <rect id="toma" x="380" y="45" width="30" height="30" rx="5" fill="#334e68" stroke="#e2e8f0" stroke-width="2"/>
+                    <text x="395" y="64" text-anchor="middle" fill="#0f172a" font-size="9" font-weight="700">TC</text>
+                    <path d="M265 75 V138 M410 60 H420 V138" stroke="#7dd3fc" stroke-width="3" fill="none"/>
+                </svg>
+                <div id="simstate" style="font-weight:bold;margin:8px"></div>
+                <div id="simdet" style="font-size:0.9em;margin-bottom:8px;color:#d1e5ef;min-height:1.2em"></div>
+                <label style="color:#e2e8f0">Hora: <input type="range" id="hset" min="0" max="95" value="76"></label><br>
+                <button id="bRun">Avanzar</button>
+                <button id="bSel">Selector: AUTO</button>
+                <button id="bClr">Borrar programa</button>
+                <p id="prog" style="font-size:0.85em;color:#d1e5ef"></p>
+            </div>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">2. Observaciones en el taller</h3>
+            <ol>
+                <li>Programa una franja próxima a la hora actual y espera (o avanza el disco a mano) para comprobar el encendido.</li>
+                <li>Comprueba con el polímetro que la toma recibe tensión solo dentro de la franja.</li>
+                <li>Pasa el selector a ON y comprueba el encendido permanente.</li>
+                <li>Anota los resultados en la hoja de registro.</li>
+            </ol>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">3. Averías frecuentes</h3>
+            <table>
+                <thead><tr><th>Síntoma</th><th>Causa probable</th></tr></thead>
+                <tbody>
+                    <tr><td>El disco no gira</td><td>Falta fase en L o neutro en N (motor sin alimentar).</td></tr>
+                    <tr><td>El disco gira pero nunca se enciende</td><td>Falta el puente de fase al borne 1, segmentos no accionados o salida 2 sin conectar.</td></tr>
+                    <tr><td>Se enciende a horas equivocadas</td><td>Hora mal ajustada o segmentos programados en sentido contrario.</td></tr>
+                    <tr><td>Siempre encendido</td><td>Selector en ON o receptores conectados a L en vez de a 2.</td></tr>
+                    <tr><td>La lámpara funciona pero la toma no</td><td>Neutro o salida 2 sin conectar en la toma.</td></tr>
+                    <tr><td>Se atrasa tras un corte de luz</td><td>Modelo sin reserva de marcha: hay que reajustar la hora.</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">4. Guion recomendado para el vídeo</h3>
+            <ol>
+                <li>Presentación del reto y del interruptor horario.</li>
+                <li>Canalización y conductores de cada tramo.</li>
+                <li>Cableado del motor, del contacto y de los receptores.</li>
+                <li>Verificación con el polímetro sin tensión.</li>
+                <li>Programación, prueba autorizada y medidas.</li>
+            </ol>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 CFGM Instalaciones Eléctricas y Automáticas · Módulo 0235 Instalaciones eléctricas interiores</p>
+    </footer>
+<script>
+var seg = [], q = 76, sel = 'AUTO', run = null;
+for (var i = 0; i < 96; i++) seg.push(i >= 76 && i < 94);   // 19:00–23:30 por defecto
+var disco = document.getElementById('disco'), horas = document.getElementById('horas');
+for (var h = 0; h < 24; h++) {
+  var col = document.createElement('div'); col.style.display = 'grid'; col.style.gap = '1px';
+  for (var k = 0; k < 4; k++) {
+    (function(idx){
+      var b = document.createElement('div'); b.id = 's' + idx; b.title = fmt(idx);
+      b.style.cssText = 'height:14px;border-radius:2px;cursor:pointer;border:1px solid #64748b';
+      b.addEventListener('click', function(){ seg[idx] = !seg[idx]; draw(); });
+      col.appendChild(b);
+    })(h * 4 + k);
+  }
+  disco.appendChild(col);
+  var t = document.createElement('div'); t.textContent = h; t.style.textAlign = 'center'; horas.appendChild(t);
+}
+function fmt(i){ var h = Math.floor(i / 4), m = (i % 4) * 15; return (h < 10 ? '0' : '') + h + ':' + (m < 10 ? '0' : '') + m; }
+function set(id, a, v){ document.getElementById(id).setAttribute(a, v); }
+function draw(){
+  var on = sel === 'ON' || seg[q];
+  for (var i = 0; i < 96; i++) {
+    var b = document.getElementById('s' + i);
+    b.style.background = seg[i] ? '#fbbf24' : '#334e68';
+    b.style.outline = i === q ? '2px solid #f8fafc' : 'none';
+  }
+  document.getElementById('reloj').textContent = fmt(q);
+  set('cto', 'd', on ? 'M70 85 L100 85' : 'M70 85 L100 72');
+  set('w2', 'stroke', on ? '#fbbf24' : '#c4b5fd');
+  set('lamp', 'fill', on ? '#fde047' : '#334e68');
+  set('toma', 'fill', on ? '#86efac' : '#334e68');
+  document.getElementById('simstate').textContent = on ? 'SALIDA 2 ACTIVADA · L ENCENDIDA · TC CON TENSIÓN' : 'SALIDA 2 DESACTIVADA · L APAGADA · TC SIN TENSIÓN';
+  document.getElementById('simdet').textContent = sel === 'ON' ? 'Selector en ON: encendido permanente, independiente del programa.' : (seg[q] ? 'Segmento accionado: contacto 1-2 cerrado.' : 'Segmento sin accionar: contacto 1-2 abierto.');
+  document.getElementById('hset').value = q;
+  var n = seg.filter(Boolean).length;
+  document.getElementById('prog').textContent = 'Segmentos programados: ' + n + ' (' + (n * 15 / 60).toString().replace('.', ',') + ' h de encendido al día)';
+}
+document.getElementById('hset').addEventListener('input', function(){ q = parseInt(this.value, 10); draw(); });
+document.getElementById('bRun').addEventListener('click', function(){
+  if (run) { clearInterval(run); run = null; this.textContent = 'Avanzar'; }
+  else { run = setInterval(function(){ q = (q + 1) % 96; draw(); }, 250); this.textContent = 'Detener'; }
+});
+document.getElementById('bSel').addEventListener('click', function(){ sel = sel === 'AUTO' ? 'ON' : 'AUTO'; this.textContent = 'Selector: ' + sel; draw(); });
+document.getElementById('bClr').addEventListener('click', function(){ for (var i = 0; i < 96; i++) seg[i] = false; draw(); });
+draw();
+</script>
+    <button type="button" class="btn-imprimir" onclick="window.print()" aria-label="Imprimir esta página">&#128424; Imprimir</button>
+</body>
+</html>
