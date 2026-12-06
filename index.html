@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Práctica 17. Interruptor horario. Descripción</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <header>
+        <h1>Instalaciones eléctricas interiores</h1>
+        <p>Práctica 17. Interruptor horario. Descripción</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li class="active"><a href="index.html">Práctica 17 (Interruptor horario)</a></li>
+            <li><a href="rubrica_17.html">Rúbrica evaluación</a></li>
+            <li><a href="esquema_17.html">Esquema y montaje</a></li>
+            <li><a href="simulacion_17.html">Simulación</a></li>
+            <li><a href="presupuesto.html">Presupuesto</a></li>
+            <li><a href="glosario.html">Glosario</a></li>
+            <li><a href="prl.html">Seguridad y PRL</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+
+        <h2>17.- Control de un punto de luz y una toma de corriente mediante interruptor horario</h2>
+
+        <div class="section">
+            <h3 class="section-header">1. Descripción de la práctica</h3>
+            <p>En un local se desea que un <strong>punto de luz (L)</strong> y una <strong>toma de corriente (TC)</strong> (por ejemplo, para un rótulo o un termo) funcionen <strong>solo en las franjas horarias programadas</strong>. Para ello se instala un <strong>interruptor horario analógico</strong> modular en la caja de distribución (modelo del plano: Theben SYN 160 a, programa diario de 24 h con segmentos de 15 min).
+Como técnico/a en formación, deberás interpretar el plano, ejecutar la canalización, montar el interruptor horario en el carril DIN, cablear la lámpara y la toma, programar las franjas, verificar el circuito, realizar las medidas eléctricas y comprobar su funcionamiento.</p>
+
+            <h3 class="section-header">2. Requisitos funcionales</h3>
+            <p><strong>2.1.- Alimentación del reloj:</strong> El motor síncrono (M) del interruptor horario se alimenta por los bornes <strong>L (fase)</strong> y <strong>N (neutro)</strong>.</p>
+            <p><strong>2.2.- Contacto:</strong> La fase llega también al borne <strong>1</strong> (común del contacto). El borne <strong>2</strong> es la salida que se cierra durante las franjas programadas.</p>
+            <p><strong>2.3.- Receptores:</strong> Desde el borne 2 se alimentan <strong>la lámpara L y la toma TC en paralelo</strong>, que vuelven al neutro. La toma lleva además conductor de protección.</p>
+            <p><strong>2.4.- Programación:</strong> En el disco se bajan (o se suben, según el modelo) los <strong>segmentos</strong> correspondientes a las franjas de encendido; cada segmento equivale a <strong>15 minutos</strong>. Se ajusta la hora actual girando el disco hasta la marca.</p>
+            <p><strong>2.5.- Mando manual:</strong> El selector frontal permite el funcionamiento <strong>automático</strong> (según programa) o el <strong>encendido permanente</strong> (ON) para pruebas.</p>
+            <div class="aviso">Consulta la hoja técnica del interruptor horario: la numeración de bornes, el sentido de los segmentos y las posiciones del selector dependen del modelo.</div>
+
+            <h3 class="section-header">3. Material suministrado / recursos</h3>
+            <ul>
+                <li>Panel didáctico de montaje.</li>
+                <li>1 caja de distribución con carril DIN e interruptor horario analógico de 230 V, 16 A.</li>
+                <li>1 caja de registro con portalámparas y lámpara (L).</li>
+                <li>1 caja de mecanismo con base de toma de corriente 16 A 2P+T (TC).</li>
+                <li>Tubo de PVC (rígido y corrugado de 16–20 mm), grapas y curvas.</li>
+                <li>Conductores H07V-K de 1,5 mm² (alumbrado) y 2,5 mm² (toma) en colores normalizados.</li>
+                <li>Herramientas aisladas, pelacables, destornillador plano para bornes DIN, polímetro.</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">4. Justificación</h3>
+            <p>Los interruptores horarios se utilizan en alumbrado de escaparates y rótulos, alumbrado exterior, riego, calefacción o termos eléctricos en horario de tarifa reducida. Permiten un importante <strong>ahorro energético</strong> y económico. Esta práctica permite comprender:</p>
+            <ul class="list-indented">
+                <li>La diferencia entre la <strong>alimentación del reloj</strong> (motor, L-N) y el <strong>contacto de salida</strong> (1-2).</li>
+                <li>La programación por segmentos y el ajuste de la hora.</li>
+                <li>La conexión de receptores de distinta naturaleza (alumbrado y toma) a una misma salida.</li>
+                <li>La comparación con el telerruptor (Práctica 15) y el minutero (Práctica 16).</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">5. Contexto</h3>
+            <table>
+                <thead><tr><th>Aspecto</th><th>Detalle</th></tr></thead>
+                <tbody>
+                    <tr><td><strong>Público Objetivo</strong></td><td>1.º CFGM Instalaciones Eléctricas y Automáticas.</td></tr>
+                    <tr><td><strong>Módulo Profesional</strong></td><td>0235. Instalaciones eléctricas interiores.</td></tr>
+                    <tr><td><strong>Duración Estimada</strong></td><td>6–8 horas (teoría + montaje + programación, verificación y medidas).</td></tr>
+                    <tr><td><strong>Espacio y Recursos</strong></td><td>Aula-taller con paneles de montaje, cajas con carril DIN, interruptores horarios y polímetros.</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">6. Resultado de Aprendizaje y Criterios de Evaluación</h3>
+            <p><strong>RA1.</strong> Monta la instalación eléctrica de un local de vivienda, analizando el funcionamiento de sus elementos y aplicando la normativa.</p>
+            <table>
+                <thead><tr><th>Código</th><th>Criterio de Evaluación (CE)</th></tr></thead>
+                <tbody>
+                    <tr><td><strong>CE 1.1</strong></td><td>Realiza las medidas eléctricas del circuito (resistencia, tensión e intensidad).</td></tr>
+                    <tr><td><strong>CE 1.4</strong></td><td>Monta los circuitos y comprueba su correcto funcionamiento.</td></tr>
+                    <tr><td><strong>CE 1.5</strong></td><td>Ejecuta las canalizaciones, cajas de registro y cajas de mecanismos con calidad.</td></tr>
+                    <tr><td><strong>CE 1.9</strong></td><td>Verifica el circuito midiendo la resistencia al accionar los mecanismos (abierto y cerrado).</td></tr>
+                </tbody>
+            </table>
+            <p>Referencia curricular: <a href="https://www.juntadeandalucia.es/boja/2009/164/1" target="_blank" rel="noopener noreferrer">Orden de 7 de julio de 2009 (BOJA) ↗</a>. Adaptar a la programación del departamento y a la normativa vigente.</p>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">7. Metodología y Métodos de Enseñanza</h3>
+            <p><strong>Metodología:</strong> Activa, práctica y competencial, basada en Aprendizaje Basado en Retos: interpretar, montar, programar, verificar y medir.</p>
+            <ul class="list-indented">
+                <li>Demostración guiada del interruptor horario: bornes, disco de segmentos, ajuste de hora y selector manual.</li>
+                <li>Trabajo manipulativo (carril DIN, canalización, cableado de lámpara y toma).</li>
+                <li>Simulación interactiva de la programación diaria.</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">8. Actividades de Aprendizaje</h3>
+            <table>
+                <thead><tr><th>Fase</th><th>Actividad</th><th>CE</th></tr></thead>
+                <tbody>
+                    <tr><td><strong>Teoría</strong> (60 min)</td><td>Interruptor horario: motor síncrono, contacto, segmentos, reserva de marcha. Lectura del esquema eléctrico y de montaje.</td><td>CE 1.4</td></tr>
+                    <tr><td><strong>Canalización</strong> (60 min)</td><td>Caja de distribución, caja de la lámpara y caja de la toma; tubos y curvas.</td><td>CE 1.5</td></tr>
+                    <tr><td><strong>Cableado y conexión</strong> (90 min)</td><td>Montaje del interruptor horario en carril DIN y cableado <strong>sin tensión</strong>.</td><td>CE 1.4</td></tr>
+                    <tr><td><strong>Verificación</strong> (45 min)</td><td>Contacto 1-2 abierto y cerrado (segmento y selector); continuidad de lámpara y toma.</td><td>CE 1.9</td></tr>
+                    <tr><td><strong>Programación y prueba</strong> (60 min)</td><td>Ajuste de hora, programación de franjas, revisión del docente, prueba con tensión y medidas.</td><td>CE 1.1, 1.4</td></tr>
+                    <tr><td><strong>Final</strong> (30 min)</td><td>Registro de medidas y grabación del vídeo del montaje.</td><td>CE 1.1, 1.4</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">9. Agrupamientos</h3>
+            <ul class="list-indented">
+                <li><strong>Individual:</strong> Hoja de registro de medidas y hoja de programación.</li>
+                <li><strong>Parejas:</strong> Montaje físico (fomenta la cooperación y la revisión mutua).</li>
+                <li><strong>Gran Grupo:</strong> Aplicaciones reales y comparativa telerruptor / minutero / interruptor horario.</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">10. Atención a la Diversidad e Inclusión</h3>
+            <ul class="list-indented">
+                <li>Uso de <strong>material visual ampliado</strong> y esquemas en colores.</li>
+                <li>Uso de la <strong>simulación interactiva</strong> para el alumnado con dificultades motrices.</li>
+                <li><strong>Andamiaje progresivo</strong>:
+                    <ul>
+                        <li>Nivel Básico: Montaje, programación de una franja y prueba de funcionamiento.</li>
+                        <li>Nivel Avanzado: Programar varias franjas (p. ej., escaparate de 19:00 a 23:30 y termo de 02:00 a 06:00) y calcular la energía consumida al día.</li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">11. Evaluación</h3>
+            <h4>Criterios de Evaluación:</h4>
+            <ol>
+                <li>Funcionamiento del circuito (CE 1.4).</li>
+                <li>Calidad de las canalizaciones (CE 1.5).</li>
+                <li>Verificación del circuito con el polímetro (CE 1.9).</li>
+                <li>Medidas eléctricas: resistencia, tensión e intensidad (CE 1.1).</li>
+            </ol>
+            <h4>Instrumentos / Técnicas:</h4>
+            <ul class="list-indented">
+                <li>Rúbrica de desempeño práctico.</li>
+                <li>Lista de cotejo (checklist) para el montaje.</li>
+                <li>Hoja de registro de medidas.</li>
+                <li>Observación directa del trabajo en el taller.</li>
+                <li>Autoevaluación: ¿qué ocurre si se corta la alimentación del reloj? ¿Cuántos segmentos hay que accionar para encender 2 h 30 min?</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">12. Recursos y Materiales</h3>
+            <ul class="list-indented">
+                <li><strong>Hardware:</strong> Panel didáctico, caja de distribución con carril DIN, interruptor horario analógico, punto de luz, toma de corriente 2P+T, tubo PVC, conductores H07V-K, polímetro.</li>
+                <li><strong>Software:</strong> Simulación interactiva de la práctica.</li>
+                <li><strong>Documentación:</strong> Esquema eléctrico y de montaje, hoja técnica del interruptor horario, REBT, ITC-BT-19, ITC-BT-21 e ITC-BT-25.</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">13. Seguridad y Normativa</h3>
+            <ul class="list-indented">
+                <li>Montaje, modificaciones y medidas de resistencia <strong>siempre sin tensión</strong>.</li>
+                <li>Aplicación de las <strong>cinco reglas de oro</strong> antes de cualquier manipulación.</li>
+                <li>Prohibido energizar el panel sin la <strong>revisión del docente</strong>.</li>
+                <li>Aunque la lámpara esté apagada, el interruptor horario mantiene <strong>tensión en L, N y 1</strong>, y la salida puede activarse en cualquier momento según el programa: cortar la alimentación antes de manipular.</li>
+                <li>La toma de corriente debe llevar siempre <strong>conductor de protección</strong>.</li>
+                <li>Normativa: REBT, ITC-BT-19 (colores y secciones), ITC-BT-21 (tubos) e ITC-BT-25 (circuitos de vivienda).</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">14. Entregables</h3>
+            <h4>Obligatorio</h4>
+            <ul class="list-indented">
+                <li>Realiza el <strong>vídeo del montaje</strong> en el taller (3–5 min), mostrando la programación y el encendido/apagado automático y manual.</li>
+                <li>Entrega la <strong>hoja de registro de medidas</strong> y la <strong>hoja de programación</strong>.</li>
+            </ul>
+            <h4>Mejora del circuito (trabajo adicional)</h4>
+            <ol>
+                <li>Calcular la energía diaria y mensual consumida por la lámpara y por un termo de 1500 W conectado a la toma con el programa realizado.</li>
+                <li>Investigar las ventajas de un interruptor horario <strong>digital</strong> (programa semanal, cambio horario automático).</li>
+            </ol>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 CFGM Instalaciones Eléctricas y Automáticas · Módulo 0235 Instalaciones eléctricas interiores</p>
+    </footer>
+
+    <button type="button" class="btn-imprimir" onclick="window.print()" aria-label="Imprimir esta página">&#128424; Imprimir</button>
+</body>
+</html>
